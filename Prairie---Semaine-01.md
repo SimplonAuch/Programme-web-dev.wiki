@@ -19,7 +19,7 @@
 
 ## Mardi
 
-* HTML/CSS: projet CV, 
+* HTML/CSS: [Projet CV](https://github.com/SimplonAuch/Projet-CV), 
 * Mob Programming : défi d'intégration.
 
 ## Mercredi
