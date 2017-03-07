@@ -15,18 +15,58 @@
  * Ubuntu : 
    * [Installation Ubuntu](https://doc.ubuntu-fr.org/installation)
  * Sublime text 
-* Bash
 
 ## Mardi
+* Bash
 
-* HTML/CSS: [Projet CV](https://github.com/SimplonAuch/Projet-CV), 
+```
+Ce déplacer dans l'architecture de dossier en dossier:
+cd
+
+Créer un dossier:
+mkdir 
+
+Créer un fichier:
+touch
+
+Supprimer un dossier/fichier:
+rm
+
+Lister contenu du dossier:
+ll
+```
+* HTML/CSS: CV
+* Git:
+
+```
+Initialiser git:
+git init
+
+Ajouter une connexion:
+git remote add origin
+
+Afficher les différentes connexions:
+git remote -v
+
+Afficher les status:
+git status
+
+Ajouter un nouveaux fichier/dossier:
+git add
+
+Faire un commit:
+git commit
+
+Envoyé vers la connexion distante (branch master):
+git push origin master
+
+Afficher les logs:
+git log
+
+```
+* Github 
 * Mob Programming : défi d'intégration.
 
 ## Mercredi
 
-* Git : 
-  *  [Git Book](https://git-scm.com/book/fr/v2)
-* Github 
-* Pair Programming : Suite défi d'intégration.
-* Initiation à la programmation : Scratch.
-
+Surprise !
