@@ -65,9 +65,21 @@ git log
 
 ```
 * Github 
-* Mob Programming : défi d'intégration.
-https://github.com/SimplonSt-Gaudens/programme-web-dev/tree/master/defi_integration
+* Mob Programming : [défi d'intégration](https://github.com/SimplonSt-Gaudens/programme-web-dev/tree/master/defi_integration)
 
 ## Mercredi
 
-Surprise !
+* Mob Programming la suite !
+* Découverte de l'algorithmie avec Scratch : Défi labyrinthe
+
+Ressource : 
+ - Flexbox :[flexboxfroggy](http://flexboxfroggy.com) / [flexboxdefense](http://www.flexboxdefense.com) / [css tricks](https://css-tricks.com/snippets/css/a-guide-to-flexbox)
+ - [Scratch](https://scratch.mit.edu/)
+
+## Jeudi
+
+* Introduction JS
+* [Calculatrice 101](https://github.com/SimplonAuch/Calculatrice-JS101)
+
+Ressource : 
+ - [Eloquent JS](https://fr.eloquentjavascript.net/contents.html)
