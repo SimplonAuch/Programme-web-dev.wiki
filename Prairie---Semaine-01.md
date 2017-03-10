@@ -83,3 +83,12 @@ Ressource :
 
 Ressource : 
  - [Eloquent JS](https://fr.eloquentjavascript.net/contents.html)
+
+
+## Vendredi
+
+* Améliorer "nombre mystère" avec une interface HTML et jQuery
+* fabriquer une calculatrice en HTML/JS
+
+Ressource :
+- [Documentation jQuery](http://api.jquery.com/)
