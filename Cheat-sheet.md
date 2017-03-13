@@ -55,17 +55,17 @@ var var5 = ['valeur 1', 3, 'valeur 2', true];
 ## opérations
 
 ```javascript
-var1 = var1 + 1;			// var1 vaut maintenant 6, une addition
+var1 = var1 + 1;		// var1 vaut maintenant 6, une addition
 var1++;					// var1 vaut maintenant 7, une autre addition
 
-var2 = var2 + " encore";		// var2 vaut maintenant "du texte encore", c'est une concaténation
+var2 = var2 + " encore";	// var2 vaut maintenant "du texte encore", c'est une concaténation
 
 var3 = ! var3;				// var3 vaut maintenant false;
 
-var5.push('tralala');			// var5 vaut maintenant ['valeur 1', 3, 'valeur 2', true, 'tralala']
+var5.push('tralala');		// var5 vaut maintenant ['valeur 1', 3, 'valeur 2', true, 'tralala']
 
 var6 = var5.pop();			// var5 va à nouveau valoir sa valeur initiale : ['valeur 1', 3, 'valeur 2', true];
-					// var6 vaut 'tralala'
+						// var6 vaut 'tralala'
 
 console.log( var5[1] );		// la console va afficher 3
 ```
@@ -79,12 +79,12 @@ affectation avec un seul "=";
 # boucles et conditions
 
 Le cas général, la syntaxe est de la forme suivante :
-
+```javascript
 MOTCLE ( paramètres et/ou conditions ) {
 	// Le code entre accolades est exécuté en
 	// cas de vérification des conditions
 }
-
+```
 
 ## Important :
  
@@ -95,7 +95,8 @@ comparaison avec deux "==";
 
 ```javascript
 if ( var1 == 5 ) {
-	// ce bloc de code ne sera pas exécuté
+	// var1 vallant 7, ce bloc
+	// de code ne sera pas exécuté
 
 }
 
