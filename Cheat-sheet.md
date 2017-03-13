@@ -128,6 +128,7 @@ for (  var i=0   ;    i<10      ;   i++    ) {
 
 ## fonction sans paramètre, ni valeur de retour
 
+La fonction n'est PAS exécutée au moment où on l'écrit, mais seulement lorsqu'elle est appelée.
 ```javascript
 function afficher_var2() {
 	console.log( 'hello !' );
@@ -137,7 +138,7 @@ afficher_var2();
 console.log( var1 );
 console.log( var3 );
 
-// Ce code affiche 'hello', puis var1, et enfin var3
+// Ce code va afficher 'hello', puis var1, et enfin var3
 ```
 
 
