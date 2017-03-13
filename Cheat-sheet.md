@@ -130,11 +130,12 @@ for (  var i=0   ;    i<10      ;   i++    ) {
 
 La fonction n'est PAS exécutée au moment où on l'écrit, mais seulement lorsqu'elle est appelée.
 ```javascript
+// La fonction est définie maitnenant, mais n'est pas exécutée ici
 function afficher_var2() {
 	console.log( 'hello !' );
 }
 
-afficher_var2();
+afficher_var2();	// La fonction est exécutée maintenant
 console.log( var1 );
 console.log( var3 );
 
