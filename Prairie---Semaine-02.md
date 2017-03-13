@@ -1,0 +1,20 @@
+# Prairie - Semaine 02 - du 13/03/2017 au 17/03/2017
+
+## Objectif : 
+
+* Aquérir les concepts essentiels de la programmation (variables, boucles, conditions, fonctions)
+* 
+
+## Lundi 
+
+* L'apprentissage par l'expérimentation :
+  Ici on ne JUGE PAS, et il n'y a PAS d'échec.
+  Tu TEST, tu APPRENDS et tu EXPLIQUES A TON VOISIN, ou au groupe entier, quand t'as compris un truc.
+* Le travail d'équipe
+  Recours au Chromecast pour diffuser la bonne parole ou exposer un problème au groupe.
+* Révision sur les concepts de la programmation (variables, boucles, conditions, fonctions)
+* Expérimenter sur la base du 'Cheat sheet' et sur la calculatrice
+
+
+Ressource : 
+
