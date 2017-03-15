@@ -16,5 +16,10 @@
 * Expérimenter sur la base du 'Cheat sheet' et sur la calculatrice
 
 
-Ressource : 
+## Mardi
 
+* Défit todolist
+* Travail en agilité
+* Todo, progress, test, done
+* itérations en sprints
+* répartition du travail en petits groupes
