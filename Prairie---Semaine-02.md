@@ -30,3 +30,15 @@
 * Lecture de test unitaire -> fizzBuzz game -> [fizzBuzz](https://github.com/SimplonAuch/Coding-dojo-FizzBuzz)
 * Découverte du coding dojo
 * Et si on faisait des katas ? [Codewars](https://www.codewars.com/dashboard)
+
+## Jeudi
+
+* On continue sur Codewars en mode coding dojo
+* Défit "recherche web" :
+  https://github.com/SimplonTlse02/prairie/blob/master/defi_recherche_web.md
+
+## Vendredi 
+
+* Team building avec Victor
+* information ERN
+* présentation d'un projet client (réel !)
