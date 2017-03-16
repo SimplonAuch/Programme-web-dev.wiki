@@ -27,6 +27,6 @@
 ## Mercredi
 
 * Défit todolist la suite -> correction
-* Lecture de test unitaire -> fizzBuzz game -> correction
+* Lecture de test unitaire -> fizzBuzz game -> [fizzBuzz](https://github.com/SimplonAuch/Coding-dojo-FizzBuzz)
 * Découverte du coding dojo
 * Et si on faisait des katas ? [Codewars](https://www.codewars.com/dashboard)
