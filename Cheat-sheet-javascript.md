@@ -1,11 +1,11 @@
 # Sommaire :
 
 - [commentaires](#user-content-commentaires)
-- variables / tableaux
-- boucles / conditions
-- fonctions
-- jQuery
-- doc en ligne
+- [variables / tableaux](#user-content-variables)
+- [boucles / conditions](#user-content-boucles-et-conditions)
+- [fonctions](#user-content-fonctions)
+- [jQuery](#user-content-jquery)
+- [doc en ligne](#user-content-doc-en-ligne)
 
 
 
