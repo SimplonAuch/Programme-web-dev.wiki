@@ -23,3 +23,10 @@
 * Todo, progress, test, done
 * itérations en sprints
 * répartition du travail en petits groupes
+
+## Mercredi
+
+* Défit todolist la suite -> correction
+* Lecture de test unitaire -> fizzBuzz game -> correction
+* Découverte du coding dojo
+* Et si on faisait des katas ? [Codewars](https://www.codewars.com/dashboard)
