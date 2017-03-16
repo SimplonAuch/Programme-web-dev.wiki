@@ -8,27 +8,21 @@
 - [doc en ligne](#user-content-doc-en-ligne)
 
 
-
-
-
 # Commentaires
+
 ```javascript
 /*
-	Un bloc de texte en commentaire...
-
-	Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
-	Nam quis semper neque. Donec ac neque ut velit elementum laoreet quis id ante. 
-	Interdum et malesuada fames ac ante ipsum primis in faucibus. 
-	Praesent dignissim ligula ac lacinia porta. Aenean efficitur lorem nibh, 
+	Ceci est n bloc de texte en commentaire
+	qui peut contenir plusieurs lignes. C'est
+	bien pratique quand on est bavard ou qu'on
+	a pas mal de choses à expliquer !
 */
 
 // Un commentaire sur une ligne
 ```
 
 
-
 # Variables
-
 
 ## initialisation
 
@@ -60,6 +54,25 @@ var6 = var5.pop();			// var5 va à nouveau valoir sa valeur initiale : ['valeur 
 
 console.log( var5[1] );		// la console va afficher 3
 ```
+
+
+## Un peu plus sur les tableaux
+```
+var colonne1 = [0,1,2,3];
+var colonne2 = ['a','b','c','d'];
+
+var deuxDimensions = [ colonne1, colonne2 ];
+```
+La variable deuxDimensions peut être représentée comme ceci :
+
+|deuxDimensions[0]|deuxDimensions[1]|
+|-|-|
+|0|a|
+|1|b|
+|2|c|
+|3|d|
+
+
 
 ## Important :
  
