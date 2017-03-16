@@ -1,18 +1,11 @@
-# Cheat sheet Javascript
+# Sommaire :
 
-```
-	
-	CHEAT SHEET JAVASCRIPT
-
-	Sommaire :	
-	 - commentaires
-	 - variables / tableaux
-	 - boucles / conditions
-	 - fonctions
-	 - jQuery
-	  - doc en ligne
-
-```
+- commentaires
+- variables / tableaux
+- boucles / conditions
+- fonctions
+- jQuery
+- doc en ligne
 
 
 
