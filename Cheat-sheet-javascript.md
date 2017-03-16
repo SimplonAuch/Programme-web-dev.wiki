@@ -65,14 +65,18 @@ var deuxDimensions = [ colonne1, colonne2 ];
 ```
 La variable deuxDimensions peut être représentée comme ceci :
 
-|deuxDimensions[0]|deuxDimensions[1]|
-|-|-|
 |0|a|
 |1|b|
 |2|c|
 |3|d|
 
-
+```
+console.log( deuxDimensions[0][3] ); // va afficher 3
+console.log( deuxDimensions[1][3] ); // va afficher 'd'
+console.log( deuxDimensions[0][0] ); // va afficher 0
+console.log( deuxDimensions[1][1] ); // va afficher 'b'
+console.log( deuxDimensions[0] ); // va afficher [0,1,2,3] !
+```
 
 ## Important :
  
