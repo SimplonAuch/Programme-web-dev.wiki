@@ -1,6 +1,6 @@
 # Sommaire :
 
-- commentaires
+- [commentaires](#user-content-commentaires)
 - variables / tableaux
 - boucles / conditions
 - fonctions
