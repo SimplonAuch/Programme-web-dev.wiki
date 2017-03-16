@@ -65,6 +65,7 @@ var deuxDimensions = [ colonne1, colonne2 ];
 ```
 La variable deuxDimensions peut être représentée comme ceci :
 
+|deuxDimensions[0]|deuxDimensions[1]|
 |-|-|
 |0|a|
 |1|b|
