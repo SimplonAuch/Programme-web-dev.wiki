@@ -20,3 +20,11 @@ Tour d'horizon des différents frameworks CSS:
 * Twitter Bootstarp
 
 Par groupes de 3, reproduisez la page d'accueil d'airbnb à l'aide de l'un des frameworks listés précédemment.
+
+
+## Mardi
+
+* Election des délégués
+* Démo découverte et installation des frameworks CSS
+* Même challenge Airbnb qu'hier... en changeant de framework !
+
