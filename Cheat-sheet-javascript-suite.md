@@ -20,7 +20,7 @@ Mais aussi (on développera ces points plus tard) :
 
 Quelques exemples, à tester sur jsfiddle.net :
 
-```
+```javascript
 console.log( 10 == '10' );
 console.log( 10 === '10' );
 
@@ -37,7 +37,7 @@ console.log( variableInexistante == null );	// génère une erreur
 ## La portée des variables
 
 
-```
+```javascript
 var variableGlobale = "Une variable globale";
 
 function patate() {
@@ -58,7 +58,7 @@ console.log( variableLocale + " dans le contexte global" );
 
 Vous avez déjà vu qu'on déclare une fonctionn de cette manière :
 
-```
+```javascript
 function ma_fonction( param1 ) {
 	return typeof param1;
 }
@@ -66,7 +66,7 @@ function ma_fonction( param1 ) {
 
 ...pour ensuite l'utiliser ainsi :
 
-```
+```javascript
 ma_fonction();
 var resultat = ma_fonction();
 
@@ -77,7 +77,7 @@ console.log( ma_fonction() );
 
 On peut aussi écrire une fonction sans lui donner de nom explicite. Dans ce cas-là, on peut l'utiliser en la stockant dasn une variable, ou en la déclarant en ligne, là où on en a besoin.
 
-```
+```javascript
 // On stocke la fonction dans uen variable :
 
 var multiplierParTrois = function( nombre ) {
