@@ -4,8 +4,8 @@ Les bases de Javascript : variables, boucles, foncitons
 
 ## Mardi
 
-- (Exos)[https://github.com/SimplonAuch/JQUERY-INIT]
-- (L'électroaimant)[https://github.com/SimplonAuch/Electroaimant]
+- [Exos](https://github.com/SimplonAuch/JQUERY-INIT)
+- [L'électroaimant](https://github.com/SimplonAuch/Electroaimant)
 
 ## Mercredi
 
