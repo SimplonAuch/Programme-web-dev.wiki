@@ -29,8 +29,9 @@ Suite :
 
 Faire de l'annuaire une vraie application, propre et bien finie :
 - intégrer Twitter Bootstrap
-  [Cf vidéo Bootstrap](https://www.youtube.com/watch?v=dE4huxFXB98) => minute 17:00
-  http://tablesorter.com
+- Rendre le tableau triable
+  - [Cf vidéo Bootstrap](https://www.youtube.com/watch?v=dE4huxFXB98) => minute 17:00
+  - http://tablesorter.com
 - enregistrer les contacts (localStorage)
 - ajouter un bouton 'Supprimer' pour chaque contact (jquery data, jquery delegate)
 - ajouter la possibilité de modifier les contacts
