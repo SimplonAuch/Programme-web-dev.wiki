@@ -30,8 +30,7 @@ Suite :
 Faire de l'annuaire une vraie application, propre et bien finie :
 - intégrer Twitter Bootstrap
   [Cf vidéo Bootstrap](https://www.youtube.com/watch?v=dE4huxFXB98) => minute 17:00
-  https://mottie.github.io/tablesorter/docs/example-option-theme-bootstrap-v3.html
-  http://tablesorter.com/docs/example-pager.html
+  http://tablesorter.com
 - enregistrer les contacts (localStorage)
 - ajouter un bouton 'Supprimer' pour chaque contact (jquery data, jquery delegate)
 - ajouter la possibilité de modifier les contacts
