@@ -1,3 +1,3 @@
 ## Lundi
 
-Créer un logiciel de gestion des placement aléatoire des apprenants, en Javascript/jQuery.
+Créer un logiciel de gestion des placements aléatoires des apprenants, en Javascript/jQuery.
