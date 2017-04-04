@@ -20,3 +20,8 @@ Créer un logiciel de gestion des placements aléatoires des apprenants, en Java
 - afficher la liste des précédents placements (avec les dates)
 - ajouter la possibilité de configurer 
   les apprenants, le nombre de tables, la taille des groupes...
+
+
+## Mardi
+
+Apprendre à apprendre !
