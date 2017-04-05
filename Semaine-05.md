@@ -25,3 +25,11 @@ Créer un logiciel de gestion des placements aléatoires des apprenants, en Java
 ## Mardi
 
 Apprendre à apprendre !
+
+## Mercredi
+
+- Créer une fonction qui génère des chaînes aléatoires (avec en paramètre, le nombre de caractères)
+- Générer un tableau HTML de caractères aléatoires.
+- Ajouter un bouton RADIO dans chaque titre du tableau (sur l'axe des absisses et l'axe des ordonnées).
+- Créer un bouton ACTION qui va récupérer la valeur du tableau sélectionné en absisses et ordonnées, et afficher la valeur (dans une popup, la console, ou un second tableau).
+
