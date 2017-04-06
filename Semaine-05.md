@@ -40,3 +40,7 @@ Exercices :
 - Ajouter un bouton RADIO dans chaque titre du tableau (sur l'axe des absisses et l'axe des ordonnées).
 - Créer un bouton ACTION qui va récupérer la valeur du tableau sélectionné en absisses et ordonnées, et afficher cette valeur dans une popup, la console, ou un second tableau HTML.
 
+## Jeudi
+
+Suite des exercices
+(Le détail ici)[https://github.com/SimplonAuch/tableau2d-js]
