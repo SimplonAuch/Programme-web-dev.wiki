@@ -8,6 +8,8 @@ Créer un logiciel de gestion des placements aléatoires des apprenants, en Java
 - .gitignode (node_modules)
 
 ### Programme :
+[Créer une application de placement des apprenants - méthode Victor](https://github.com/SimplonAuch/placement-victor)
+
 - créer un tableau contenant la liste des apprenants
 - créer un tableau contenant la liste des tables
 - créer une fonction de tirage au sort (array shuffle)
