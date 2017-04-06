@@ -43,4 +43,4 @@ Exercices :
 ## Jeudi
 
 Suite des exercices
-(Le détail ici)[https://github.com/SimplonAuch/tableau2d-js]
+[Le détail ici](https://github.com/SimplonAuch/tableau2d-js)
