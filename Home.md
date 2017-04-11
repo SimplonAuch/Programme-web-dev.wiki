@@ -5,3 +5,4 @@ Welcome to the Programme-web-dev wiki!
 ### [Semaine 03](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaine-03)
 ### [Semaine 04](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaine-04)
 ### [Semaine 05](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaine-05)
+### [Semaine 06](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaine-06)
