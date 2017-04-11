@@ -47,7 +47,7 @@ Suite des exercices
 
 ## Vendredi
 
-- Correction des exercices
+- Correction des exercices précédents
 
 ### Le jeu de la vie
 - Générer un tableau HTML à deux dimensions
