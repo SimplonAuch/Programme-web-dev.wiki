@@ -43,3 +43,18 @@ Exercices :
 ## Jeudi
 
 Suite des exercices
+
+
+## Vendredi
+
+- Correction des exercices
+
+### Le jeu de la vie
+- Générer un tableau HTML à deux dimensions
+- ajouter des fourmies positionnées aléatoirement
+- A chaque temps, les fourmis se déplacent dans le tableau (gauche, droite, haut et bas)
+- Si deux fourmis sont sur la même case, elles se battent !
+
+### puissance 4
+
+- Vous connaissez les règles ;)
