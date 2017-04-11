@@ -7,7 +7,7 @@ Le jeu de la vie est plus simple à coder avec des objets. On ne l'a pas vu, voi
 
 ## Mardi
 
-## Le jeu du morpion
+### Le jeu du morpion
 
 - Chacun code individuellement durant deux heures.
 - Au bout de deux heures, on échange avec le code du voisin de droite ;)
