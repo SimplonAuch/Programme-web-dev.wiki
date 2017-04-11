@@ -9,5 +9,8 @@ Le jeu de la vie est plus simple à coder avec des objets. On ne l'a pas vu, voi
 
 ### Le jeu du morpion
 
+Créer un morpion qui se joue à deux. Le jeux doit repérer quand un joueur gagne !
 - Chacun code individuellement durant deux heures.
 - Au bout de deux heures, on échange avec le code du voisin de droite ;)
+
+Pour les plus motivés, il est possible de modifier le programme pour jouer contre un ordinateur (la fonction à réaliser est très semblable à celle qui repère le gagnant !)
