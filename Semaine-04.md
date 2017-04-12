@@ -5,7 +5,9 @@ Les bases de Javascript : variables, boucles, foncitons
 ## Mardi
 
 - [Exos](https://github.com/SimplonAuch/JQUERY-INIT)
-- [L'électroaimant](https://github.com/SimplonAuch/Electroaimant)
+- Coder un électroaimant :
+  - [Le jeu](https://simplonauch.github.io/Electroaimant/)
+  - [Code source](https://github.com/SimplonAuch/Electroaimant)
 
 ## Mercredi
 
