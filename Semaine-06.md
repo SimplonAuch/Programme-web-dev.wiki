@@ -3,10 +3,10 @@
 On continue les exercices du jeu de la vie et du puissance 4 en groupes de 3
 
 Le jeu de la vie est plus simple à coder avec des objets. On ne l'a pas vu, voici ce que ça pourrait donner :
-[Le jeu de la vie, avec des objets JS](https://github.com/SimplonAuch/game-of-life)
+- [Le jeu de la vie, avec des objets JS](https://github.com/SimplonAuch/game-of-life)
 
 Un exemple de puissance 4 fonctionnel :
-[Puissance 4](https://github.com/SimplonAuch/Puissance-4)
+- [Puissance 4](https://github.com/SimplonAuch/Puissance-4)
 
 
 ## Mardi
