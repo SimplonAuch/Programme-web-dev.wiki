@@ -25,7 +25,7 @@ Pour les plus motivés, il est possible de modifier le programme pour jouer cont
 
 Matin :
 - On termine les morpions vite fait
-- on apprend AJAX et les API (application sur placement-Victor)
+- On apprend AJAX et les API (application sur placement-Victor)
 
 Après-midi :
 - Lister les communes du Gers par ordre alphabétique, en utilisant l'API cp-ville.com
