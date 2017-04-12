@@ -20,3 +20,14 @@ Créer un morpion qui se joue à deux. Le jeux doit repérer quand un joueur gag
 - Au bout de deux heures, on échange avec le code du voisin de droite ;)
 
 Pour les plus motivés, il est possible de modifier le programme pour jouer contre un ordinateur (la fonction à réaliser est très semblable à celle qui repère le gagnant !)
+
+## Mercredi
+
+Matin :
+- On termine les morpions vite fait
+- on apprend AJAX et les API (application sur placement-Victor)
+
+Après-midi :
+- Lister les communes du Gers par ordre alphabétique, en utilisant l'API cp-ville.com
+- Afficher la météo, avec l'API openweathermap.org
+
