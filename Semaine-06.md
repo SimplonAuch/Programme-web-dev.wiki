@@ -6,7 +6,8 @@ Le jeu de la vie est plus simple à coder avec des objets. On ne l'a pas vu, voi
 - [Le jeu de la vie, avec des objets JS](https://github.com/SimplonAuch/game-of-life)
 
 Un exemple de puissance 4 fonctionnel :
-- [Puissance 4](https://github.com/SimplonAuch/Puissance-4)
+- [Le jeu](https://simplonauch.github.io/Puissance-4/)
+- [Le code source](https://github.com/SimplonAuch/Puissance-4)
 
 
 ## Mardi
