@@ -35,8 +35,10 @@ Après-midi :
 
 On fabrique un blog !
 
-- Une page Admin, qui contient un formulaire permettant d'ajouter un article (titre + texte + date de rédaction)
+- Une page Admin, qui contient un formulaire permettant d'ajouter un article 
+  - (titre + texte + date de rédaction)
 - Une page Blog, qui permet d'afficher la liste des articles
+- Intégration du framework CSS de votre choix
 - Les articles sont enregistrés dans l'API json-db :
   - $.ajax()
   - adresse de l'API : http://192.168.1.50/json-db/
