@@ -31,3 +31,14 @@ Après-midi :
 - Lister les communes du Gers par ordre alphabétique, en utilisant l'API cp-ville.com
 - Afficher la météo, avec l'API openweathermap.org
 
+## Jeudi
+
+On fabrique un blog !
+
+- Une page Admin, qui contient un formulaire pemettant d'ajouter un article (titre + texte)
+- Une page Blog, qui permet d'afficher la liste des articles
+- Les articles sont enregistrés dans l'API json-db :
+  - $.ajax()
+  - adresse de l'API : http://192.168.1.50/json-db/
+
+## Vendredi
