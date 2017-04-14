@@ -35,10 +35,17 @@ Après-midi :
 
 On fabrique un blog !
 
-- Une page Admin, qui contient un formulaire pemettant d'ajouter un article (titre + texte)
+- Une page Admin, qui contient un formulaire permettant d'ajouter un article (titre + texte + date de rédaction)
 - Une page Blog, qui permet d'afficher la liste des articles
 - Les articles sont enregistrés dans l'API json-db :
   - $.ajax()
   - adresse de l'API : http://192.168.1.50/json-db/
 
+
 ## Vendredi
+
+- Ajouter la possibilité de supprimer les articles
+- Ajouter la possibilité de modifier les articles
+- Améliorer la présentation en intégrant markdown
+  - npm install markdown
+  - [documentation](https://github.com/evilstreak/markdown-js)
