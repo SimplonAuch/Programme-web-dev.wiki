@@ -47,8 +47,8 @@ On fabrique un blog !
 ## Vendredi
 
 - Ajouter la possibilité de supprimer les articles
-- Ajouter la possibilité de modifier les articles
 - Prévoyez que l'API peut planter (vérifiez que l'API renvoie bien 'ok' !)
+- Ajouter la possibilité de modifier les articles
 - Améliorer la présentation en intégrant markdown
   - npm install markdown
   - [documentation](https://github.com/evilstreak/markdown-js)
