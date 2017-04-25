@@ -26,3 +26,8 @@ Présentation des revues de presse :
 Live Coding sur la fabrication d'un blog avec jQuery et le webservice json-db
 
 ...puis on continue sur le développement de vos blogs !
+
+
+## Vendredi
+
+On termine les blogs !
