@@ -1,7 +1,6 @@
 ## Lundi 
 
-### Intro à expressJS !
-(exercice)[https://github.com/SimplonAuch/Intro-express-js]
+[exercice](https://github.com/SimplonAuch/Intro-express-js)
 
 ## Mardi
 
