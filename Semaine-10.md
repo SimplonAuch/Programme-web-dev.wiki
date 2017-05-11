@@ -33,5 +33,5 @@ Améliorations du formulaire Facebook :
       - champ tel/email mal orthographié
       - présence d'un nmobre dans le champ nom ou prénom
       - longueur des champs nom/prénom obligatoirement supérieure à 2 caractères
-
+Pour la validation utiliser obligatoirement cette librairie [Validator js](https://github.com/chriso/validator.js/)
 
