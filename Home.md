@@ -12,6 +12,6 @@ Welcome to the Programme-web-dev wiki!
 ### [Semaine 10](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaine-10)
 
 ### [Semaine 11](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaine-11)
-### [Semaines 12/13/14 (projets pédagos)](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaines-12-13-14)
-### [Semaine 15 (hallenge inter-promos)](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaine-15)
+### [Semaines 12~14 (projets pédagos)](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaines-12-13-14)
+### [Semaine 15 (challenge inter-promos)](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaine-15)
 ### [Semaine 16 (intro PHP)](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaine-16)
