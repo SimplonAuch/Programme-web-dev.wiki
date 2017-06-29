@@ -10,14 +10,14 @@ https://github.com/SimplonTlse02/php-rpgmgch
 
 ## Jeudi
 
-### Présentations :
+### Matin : Présentations + suite exos POO
+
+Présentations prévues :
 - Max : Laravel
 - Rafael : Zend
 - Greg : CakePHP
 
-Suite des exos sur la POO
-
-### Développez un annuaire
+### Après-midi : développement d'un annuaire
 
 Le besoin est le suivant : Développer un annuaire de personnes pouvant être classées dans un ou plusieurs groupes. Ces groupes peuvent être configurés dans l'application (une zone de liste doit être proposée sur le(s) formulaire(s) d'enregistrement et/ou de modification d'une personne). Il doit être possible d'enregistrer les données suivantes pour chaque personne : nom, prénom, entreprise, date de naissance, adresse, téléphone, groupe(s). Bien évidemment, l'application doit gérer l'ajout, la modification et la suppression de personnes. Elle doit aussi permettre d'afficher tous les utilisateurs, ou les utilisateurs par groupes.
 
