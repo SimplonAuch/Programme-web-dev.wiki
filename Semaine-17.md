@@ -29,13 +29,10 @@ Le besoin est le suivant : Développer un annuaire de contacts dont les contacts
 ### Tip :
 
 N'oubliez pas qu'un gros problème est résolu en le scindant en plusieurs petites tâches, faciles à résoudre. Je vous propose de scinder le projet comme suit (mais vous faites comme vous voulez...) :
-- Dans un premier temps, créez une page HTML avec un formulaire de saisie de contact, sans vous préoccuper des groupes.
-- Créez ensuite une page PHP qui doit récupérer les résultats du formulaire de saisie, et sauvegarde l'enregistrement dans une table MySQL. L'affichage sera un message HTML indiquant le succès ou l'erreur d'enregistrement.
-- Créez ensuite une page affichant un tableau de contacts.
-- Créez une page d'ajout de groupe (elle peut aussi afficher les groupes déjà existants)
-- Créez une page menu.html contenant un bloc HTML affichant le menu (annuaire / ajout contact / ajout groupe)
-
-Pour les plus motivés, vous pouvez réaliser une page qui fasse à la fois l'affichage, l'ajout, la modification et la suppression de contacts (on l'a déjà fait en JS => https://github.com/SimplonAuch/annuairejs).
-
-Pour les plus fénéants, vous pouvez toujours partir de l'annuaire que vous aviez fait en JS (attention, c'est un piège : vous allez galérer !)
-
+- Créez d'abord une page formulaire de saisie de contact en HTML, sans vous préoccuper dans un premier temps des groupes. Créez aussi une page destination en PHP, qui enregistre le contact dans une table, et affiche un résultat positif ou un message d'erreur.
+- Quand c'est fait, faite la même chose avec les groupes : une page HTML qui propose un formulaire pour ajouter un nouveau groupe. Une seconde page PHP permet d'enregistrer le groupe et d'afficher un message de succès ou d'erreur.
+- Créez ensuite une page qui affiche l'annuaire, et une autre page qui affiche la liste des groupes.
+- Adaptez maintenant vos codes pour que la saisie du contact permette aussi d'enregistrer le ou les groupes.
+- Créez ensuite une page de modification de contact (réfléchissez à exploiter le code précédemment fait...).
+- Créez une page pour supprimer un contact.
+- Refactorisez votre code pour que l'affichage de l'annuaire permette aussi d'éduter les contacts (ajout/modification/suppression)
