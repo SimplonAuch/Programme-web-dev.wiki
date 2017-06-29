@@ -10,14 +10,12 @@ https://github.com/SimplonTlse02/php-rpgmgch
 
 ## Jeudi
 
-### Matin : Présentations + 
-
-Présentations prévues :
+Présentations de frameworks PHP
 - Max : Laravel
 - Rafael : Zend
 - Greg : CakePHP
 
-### Après-midi : suite exos POO
+suite des exos POO
 
 ## Vendredi : développement d'un annuaire
 
