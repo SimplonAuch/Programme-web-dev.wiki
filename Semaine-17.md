@@ -35,5 +35,7 @@ N'oubliez pas qu'un gros problème est résolu en le scindant en plusieurs petit
 - Créez une page d'ajout de groupe (elle peut aussi afficher les groupes déjà existants)
 - Créez une page menu.html contenant un bloc HTML affichant le menu (annuaire / ajout contact / ajout groupe)
 
-Pour les plus motivés, vous pouvez réaliser une page qui fasse à la fois l'affichage, l'ajout, la modification et la suppression de contacts (on l'a fait en JS)
+Pour les plus motivés, vous pouvez réaliser une page qui fasse à la fois l'affichage, l'ajout, la modification et la suppression de contacts (on l'a déjà fait en JS => https://github.com/SimplonAuch/annuairejs).
+
+Pour les plus fénéants, vous pouvez toujours partir de l'annuaire que vous aviez fait en JS (attention, c'est un piège : vous allez galérer !)
 
