@@ -21,7 +21,8 @@ Présentations prévues :
 
 Le besoin est le suivant : Développer un annuaire de contacts dont les contacts pouvent être classés dans un ou plusieurs groupes. Ces groupes peuvent être configurés dans l'application (une zone de liste doit être proposée sur le(s) formulaire(s) d'enregistrement et/ou de modification d'un contact). Il doit être possible d'enregistrer les données suivantes pour chaque contact : nom, prénom, entreprise, date de naissance, adresse, téléphone, groupe(s). Bien évidemment, l'application doit gérer l'ajout, la modification et la suppression de contacts. Elle doit aussi permettre d'afficher tous les contacts, ou les contacts par groupes.
 
+### Contraintes :
 * Technos imposées : HTML, PHP, MySQL
 * Technos interdites : AJAX, CSS
-
+* Créer une base de données "annuaire" accessible par un utilisateur portant le même nom que la BDD
 
