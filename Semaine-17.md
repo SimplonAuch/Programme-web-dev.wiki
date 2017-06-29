@@ -10,14 +10,16 @@ https://github.com/SimplonTlse02/php-rpgmgch
 
 ## Jeudi
 
-### Matin : Présentations + suite exos POO
+### Matin : Présentations + 
 
 Présentations prévues :
 - Max : Laravel
 - Rafael : Zend
 - Greg : CakePHP
 
-### Après-midi : développement d'un annuaire
+### Après-midi : suite exos POO
+
+## Vendredi : développement d'un annuaire
 
 Le besoin est le suivant : Développer un annuaire de contacts dont les contacts pouvent être classés dans un ou plusieurs groupes. Ces groupes peuvent être configurés dans l'application (une zone de liste doit être proposée sur le(s) formulaire(s) d'enregistrement et/ou de modification d'un contact). Il doit être possible d'enregistrer les données suivantes pour chaque contact : nom, prénom, entreprise, date de naissance, adresse, téléphone, groupe(s). Bien évidemment, l'application doit gérer l'ajout, la modification et la suppression de contacts. Elle doit aussi permettre d'afficher tous les contacts, ou les contacts par groupes.
 
