@@ -40,3 +40,8 @@ N'oubliez pas qu'un gros problème est résolu en le scindant en plusieurs petit
 - Créez ensuite une page de modification de contact (réfléchissez à exploiter le code précédemment fait...).
 - Créez une page pour supprimer un contact.
 - Refactorisez votre code pour que l'affichage de l'annuaire permette aussi d'éduter les contacts (ajout/modification/suppression)
+
+### Nouvelles notions :
+
+- Diagramme de séquence
+- modèle entité/association
