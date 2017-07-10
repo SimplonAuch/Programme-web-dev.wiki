@@ -20,3 +20,7 @@ On se met à fond sur le projet Pokemon !
 ### Vendredi
 
 Intro à Laravel !
+ - Découverte du MVC;
+ - un petit CRUD pour la route ? [ici ](https://github.com/SimplonAuch/Laravel-Starter)
+
+
