@@ -17,3 +17,4 @@ Welcome to the Programme-web-dev wiki!
 ### [Semaine 16 (intro PHP)](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaine-16)
 ### [Semaine 17 (PHP/SQL)](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaine-17)
 ### [Semaine 18 (révisions PHP/SQL/POO + Laravel)](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaine-18)
+### [Semaine 19 (Laravel + prépa projets pédagos)](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaine-19)
