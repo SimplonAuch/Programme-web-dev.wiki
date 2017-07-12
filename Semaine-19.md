@@ -7,3 +7,8 @@
 
 - Matin : suite du projet Laravel
 - Après-midi : présentation du projet pédago URHAJ/Noctile
+
+## Mercredi
+
+- Continuez votre exploration de Laravel, sur al base du challenge Laravel-starter
+ - En parallèle, on assure les entretiens individuels avec ceux avec qui nous n'avons pas encore échangé :)
