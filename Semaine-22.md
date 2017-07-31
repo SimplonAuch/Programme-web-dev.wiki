@@ -9,11 +9,11 @@ Répartissez-vous deux projets :
 ### Fabrication d'une BDthèque (travail individuel)
 
 - Gestion de projet
-  - user stories
-  - diagramme d'état (scénario)
-  - zoning / mockup (maquette)
-  - modèle relationnel de la base de données
-  - trello
+  - versioning      : github
+  - scénarios       : user stories + diagramme d'état
+  - maquettes       : zoning / mockup
+  - base de données : modèle entité/association
+  - organisation    : trello
 - utilisez Laravel
 - base de données relationnelle MySQL de collections de BD
 - Consulter/découvrir des BD
