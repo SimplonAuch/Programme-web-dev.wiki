@@ -8,6 +8,12 @@ Répartissez-vous deux projets :
 
 ### Fabrication d'une BDthèque (travail individuel)
 
+- Gestion de projet
+  - user stories
+  - diagramme d'état (scénario)
+  - zoning / mockup (maquette)
+  - modèle relationnel de la base de données
+  - trello
 - utilisez Laravel
 - base de données relationnelle MySQL de collections de BD
 - Consulter/découvrir des BD
@@ -17,12 +23,7 @@ Répartissez-vous deux projets :
 
 ### Création du site de la promo (travail en groupe)
 
-- Gestion de projet
-  - user stories
-  - diagramme d'état (scénario)
-  - zoning / mockup (maquette)
-  - modèle relationnel de la base de données
-  - trello
+- Gestion de projet (idem BDthèque)
 - techno : Laravel ?
 - Menu
   - Accueil
