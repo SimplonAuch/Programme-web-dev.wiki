@@ -18,3 +18,8 @@ Welcome to the Programme-web-dev wiki!
 ### [Semaine 17 (PHP/SQL)](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaine-17)
 ### [Semaine 18 (révisions PHP/SQL/POO + Laravel)](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaine-18)
 ### [Semaine 19 (Laravel + prépa projets pédagos)](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaine-19)
+
+### [Semaines 20~21 (projets pédagos)](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaines-20-21)
+### [Semaine 22 (révisions)](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaine-22)
+
+### Semaines 23~24 (congés !)
