@@ -14,17 +14,17 @@ Répartissez-vous deux projets :
   - maquettes.............: zoning / mockup
   - base de données.: modèle entité/association
   - organisation..........: trello
-- utilisez Laravel
-- base de données relationnelle MySQL de collections de BD
-- Consulter/découvrir des BD
-- donner son avis/noter les BD
-- Mes BD, mes collections, mes avis
-- Mes listes d'envies
+- technos : PHP/Laravel et MySQL
+- fonctionnalités :
+  - Consulter/découvrir des BD
+  - donner son avis/noter les BD
+  - Mes BD, mes collections, mes avis
+  - Mes listes d'envies
 
 ### Création du site de la promo (travail en groupe)
 
 - Gestion de projet (idem BDthèque)
-- techno : Laravel ?
+- technos : idem BDthèque ?
 - Menu
   - Accueil
   - Simplon (philosophie, programme...)
