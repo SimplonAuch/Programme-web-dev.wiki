@@ -23,3 +23,6 @@ Welcome to the Programme-web-dev wiki!
 ### [Semaine 22 (révisions)](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaine-22)
 
 ### Semaines 23~24 (congés !)
+
+### [Semaines 25 (reprise ! suite révisions)](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaine-25)
+### [Semaines 26 ()](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaine-26)
