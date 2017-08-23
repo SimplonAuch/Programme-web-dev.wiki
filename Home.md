@@ -24,5 +24,5 @@ Welcome to the Programme-web-dev wiki!
 
 ### Semaines 23~24 (congés !)
 
-### [Semaines 25 (reprise ! suite révisions)](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaine-25)
-### [Semaines 26 ()](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaine-26)
+### [Semaines 25 (révisions / initiation à React)](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaine-25)
+### [Semaines 26 (React)](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaine-26)
