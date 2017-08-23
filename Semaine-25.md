@@ -18,7 +18,7 @@ On reprend en douceur :
 
 ## Jeudi
 
-On passe la journée avec Mathieu Chappuis de Kanopé, qui dispensera la seconde partie de son intervention sur la définition de vos offres.
+On passe la journée avec Matthieu Chappuis de Kanopé, qui dispensera la seconde partie de son intervention sur la définition de vos offres.
 
 ## Vendredi
 
