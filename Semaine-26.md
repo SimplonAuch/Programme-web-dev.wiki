@@ -38,7 +38,9 @@ Réaliser la même opération avec un second sujet choisi, mais cette fois-ci en
 
 ## Jeudi : découverte de Wordpress (1)
 
-Téléchargez et installez Wordpress en *Français*. Installez un ou plusieurs thèmes graphiques, ainsi qu'un plugin permettant de créer un formulaire. Désactivez les commentaires et ajoutez sur une page une galerie de photos !
+Téléchargez et installez Wordpress en *Français*. Ajoutez un menu, des pages, et un fil d'actualité (blog). Installez un ou plusieurs thèmes graphiques, ainsi qu'un plugin permettant de créer un formulaire. Désactivez les commentaires et ajoutez sur une page une galerie de photos !
+
+
 
 ## Vendredi : découverte de Wordpress (2)
 
