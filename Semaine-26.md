@@ -48,3 +48,9 @@ Créez un plugin qui remplace automatiquement la phrase [bonjour] saisie dans un
 - https://codex.wordpress.org/Writing_a_Plugin
 - https://codex.wordpress.org/Shortcode_API
 - [une liste de proverbes](http://citation-celebre.leparisien.fr/proverbe)
+
+Comme vous avancez super vite, faites la suite :
+- faites en sorte que votre plugin puisse être inséré comme *widget*
+- créez ensuite un *thème enfant*. Ajoutez-y un nouvel emplacement à widgets
+
+
