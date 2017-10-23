@@ -31,4 +31,6 @@ Welcome to the Programme-web-dev wiki!
 ### [Semaine 29 ()](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaine-29)
 ### [Semaine 30 ()](https://github.com/SimplonAuch/Programme-web-dev/wiki/Semaine-30)
 
-## [dernière semaine](https://github.com/SimplonAuch/Programme-web-dev/wiki/derniere-semaine)
+
+### [avant dernière semaine (Merise)](https://github.com/SimplonAuch/Programme-web-dev/wiki/avant-derniere-semaine)
+### [dernière semaine (unit testing)](https://github.com/SimplonAuch/Programme-web-dev/wiki/derniere-semaine)
